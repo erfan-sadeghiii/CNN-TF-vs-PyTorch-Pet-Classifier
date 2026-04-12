@@ -1,0 +1,5 @@
+TF V1:
+    accuracy: 0.8979 - loss: 0.9775 - val_accuracy: 0.7006 - val_loss: 1.4726
+
+    Test Loss: 1.2345
+    Test Accuracy: 0.6916
