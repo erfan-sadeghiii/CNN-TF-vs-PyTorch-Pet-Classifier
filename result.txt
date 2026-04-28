@@ -3,7 +3,16 @@ TF V1:
 
     Test Loss: 1.2345
     Test Accuracy: 0.6916
-    
+TF V1.1:
+    accuracy: 0.8247 - loss: 0.7380 - val_accuracy: 0.8259 - val_loss: 0.7018 
+
+    Test Loss: 0.7018
+    Test Accuracy: 0.8259
+TF V1.2:
+    accuracy: 0.9733 - loss: 0.2328 - val_accuracy: 0.8866 - val_loss: 0.4909 
+
+    Test Loss: 0.4909
+    Test Accuracy: 0.8866
 ------------------------------------------------------------------------------
 Pytorch V1:
     Avg Training Loss: 0.239525, Accuracy: 90.2%
