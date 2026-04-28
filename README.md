@@ -46,6 +46,7 @@ This repository demonstrates a complete pipeline for cat vs. dog image classific
 ---
 
 ## 📊 Model Performance
+![TensorFlow vd PyTorch](TF_vs_Pts_accuracy.png)
 
 ### TensorFlow Models
 
@@ -62,7 +63,6 @@ This repository demonstrates a complete pipeline for cat vs. dog image classific
 | **V1**  | 0.2395            | 90.2%             | 71.0%         | Initial model, limited data |
 
 > ⚠️ **Note:** V1 models (both TF and PyTorch) were trained on a smaller subset of data, which explains the gap between training and test accuracy (overfitting). Versions V1.1 and V1.2 used the full dataset with improved regularization.
-
 ---
 
 
@@ -87,6 +87,16 @@ This repository demonstrates a complete pipeline for cat vs. dog image classific
 
 
 
+## 🖥️ Streamlit Web App
+
+Experience the model in action with our interactive web application!
+
+
+### Features:
+- 📤 **Upload any image** and get instant predictions
+- 📊 **Confidence scores** with visual probability bars
+- 📱 **Responsive design** works on desktop and mobile
+- 🔄 **Real-time inference** using the trained model ( Pytorch V1 , Tensoflow V1 , Tensoflow V1.1 , Tensoflow V1.2 )
 
 
 
@@ -99,4 +109,6 @@ This repository demonstrates a complete pipeline for cat vs. dog image classific
 ```bash
 git clone <your-repo-url>
 cd dog_VS_cat_detection
-pip install tensorflow torch torchvision jupyter numpy matplotlib opencv-python scikit-learn
+pip install tensorflow torch torchvision jupyter numpy matplotlib opencv-python scikit-learn streamlit
+streamlit run app.py
+```
